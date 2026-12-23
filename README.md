@@ -2,8 +2,6 @@
 
 ## Project Overview
 
-This project was developed as part of Udacity's Data and Statistical Reasoning coursework.
-
 The objective is to investigate historical patterns among Catholic saints and blesseds using descriptive statistics, data visualization, and statistical hypothesis testing.
 
 The analysis focuses on whether religious status (Saint or Blessed) is associated with the historical century of death.
@@ -195,7 +193,6 @@ Open `analysis.ipynb` and execute the cells sequentially.
 
 Ensure that `saints.csv` is available in the same directory as the notebook.
 
-## Conclusion
 
 This project demonstrates how statistical methods can be applied to historical and biographical datasets.
 
